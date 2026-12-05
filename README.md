@@ -43,10 +43,10 @@ Currently, I am building **Aegis-Core**, an open-source LLM project dedicated to
 
 ### 📊 GitHub Analytics
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Zer-project&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Zer-project&theme=radical&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Zer-project&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" height="150" />
+  <img src="https://streak-stats.demolab.com/?user=Zer-project&theme=radical&hide_border=true" alt="GitHub Streak" height="150" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zer-project&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zer-project&layout=compact&theme=radical&hide_border=true" alt="Top Languages" height="150" />
 </p>
