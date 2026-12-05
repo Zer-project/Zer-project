@@ -38,15 +38,14 @@ Currently, I am building **Aegis-Core**, an open-source LLM project dedicated to
 
 ### 🚀 Featured Projects
 - **[Aegis-Core](https://github.com/zerforge/Aegis-Core)**: An experimental open-source LLM project focused on reproducible research, transparent evaluation, and safety-aware development for Cyber Security.
-- **[secure-mcp-server](https://github.com/Zer-project/secure-mcp-server)**: Secure infrastructure for AI agent workflows. *(Ganti deskripsi ini jika sudah ada)*
+- **[secure-mcp-server](https://github.com/Zer-project/secure-mcp-server)**: A security-focused MCP server for Kali Linux featuring OAuth 2.0, TLS, strict tool allowlisting, and least-privilege access controls.
 - **[security-tools](https://github.com/Zer-project/security-tools)**: A collection of custom tools for offensive/defensive security testing.
 
 ### 📊 GitHub Analytics
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Zer-project&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" height="150" />
-  <img src="https://streak-stats.demolab.com/?user=Zer-project&theme=radical&hide_border=true" alt="GitHub Streak" height="150" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Zer-project&theme=radical" alt="GitHub Profile Details" width="100%" />
 </p>
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zer-project&layout=compact&theme=radical&hide_border=true" alt="Top Languages" height="150" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Zer-project&theme=radical" alt="Top Languages" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Zer-project&theme=radical" alt="Most Commit Language" width="49%" />
 </p>
