@@ -24,7 +24,7 @@ Currently, I am building **Aegis-Core**, an open-source LLM project dedicated to
 - 🔭 I’m currently working on **Aegis-Core (Qwen3-8B QLoRA Fine-Tuning)**
 - 🌱 I’m currently learning **Advanced LLM Governance & Red Teaming Techniques**
 - 💬 Ask me about **Python, PyTorch, LLM Fine-Tuning, and Offensive Security**
-- 📫 How to reach me: **[Link Email atau LinkedIn Anda]**
+- 📫 How to reach me: **byzerproject@gmail.com**
 
 ### 💻 Tech Stack & Tools
 <p align="left">
