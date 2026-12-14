@@ -1,7 +1,8 @@
 # Zerkoth (Zer-project)
 
-**Cybersecurity & AI Engineering** — Building reproducible, safety-aware LLM systems for offensive and defensive security research.
-
+**
+Cybersecurity & AI Engineering.
+Building Aegis-Core (LLM Red Teaming) and secure MCP tooling.
 ---
 
 ## Current Focus
