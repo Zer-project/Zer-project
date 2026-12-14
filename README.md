@@ -1,6 +1,5 @@
 # Zerkoth (Zer-project)
 
-**
 Cybersecurity & AI Engineering.
 Building Aegis-Core (LLM Red Teaming) and secure MCP tooling.
 ---
